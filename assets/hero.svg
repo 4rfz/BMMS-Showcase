@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-labelledby="title desc">
+<title id="title">BMMS - Maritime decision intelligence</title><desc id="desc">Retro modernist black, cream and red graphic with a stylized navigational signal and horizon.</desc>
+<defs>
+ <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#c9bb9e" stroke-opacity=".30" stroke-width="1"/></pattern>
+ <clipPath id="panel"><rect x="742" y="22" width="436" height="396"/></clipPath>
+</defs>
+<rect width="1200" height="440" fill="#f0e6d0"/>
+<rect x="22" y="22" width="1156" height="396" fill="none" stroke="#242323" stroke-width="2"/>
+<rect x="742" y="22" width="436" height="396" fill="#242323"/>
+<g clip-path="url(#panel)">
+ <path d="M742 22h436v396H742z" fill="url(#grid)" opacity=".38"/>
+ <circle cx="960" cy="220" r="156" fill="none" stroke="#f0e6d0" stroke-opacity=".55"/>
+ <circle cx="960" cy="220" r="112" fill="none" stroke="#f0e6d0" stroke-opacity=".55"/>
+ <circle cx="960" cy="220" r="68" fill="none" stroke="#f0e6d0" stroke-opacity=".55"/>
+ <path d="M960 42v356M782 220h356M834 94l252 252M1086 94L834 346" fill="none" stroke="#f0e6d0" stroke-opacity=".28"/>
+ <path d="M960 220 1116 220A156 156 0 0 0 960 64Z" fill="#a82d30"/>
+ <path d="M960 88 1002 220 960 196 918 220Z" fill="#f0e6d0"/>
+ <path d="M960 352 918 220 960 244 1002 220Z" fill="#b74442"/>
+ <path d="M742 328h436v90H742z" fill="#242323"/>
+ <path d="M776 328h368M776 343h368" stroke="#f0e6d0" stroke-opacity=".6"/>
+ <g fill="#f0e6d0" font-family="monospace" font-size="12" letter-spacing="2"><text x="776" y="370">ENGINEERING / OPERATIONS</text><text x="776" y="391" fill="#d6857d">DECISION INTELLIGENCE</text><text x="1110" y="49">01</text></g>
+</g>
+<g font-family="Arial, Helvetica, sans-serif" fill="#242323">
+ <text x="57" y="65" font-size="13" font-weight="bold" letter-spacing="4">MARITIME TECHNOLOGY  /  PUBLIC SHOWCASE</text>
+ <path d="M57 81H705" stroke="#242323" stroke-width="1"/>
+ <rect x="57" y="111" width="12" height="95" fill="#a82d30"/>
+ <text x="84" y="204" font-size="112" font-weight="bold" letter-spacing="-4">BMMS</text>
+ <text x="57" y="256" font-size="30" font-weight="bold" letter-spacing="-0.5">Maritime decision intelligence.</text>
+ <text x="58" y="291" font-size="19">Engineering knowledge. Operational context.</text>
+ <text x="58" y="317" font-size="19">Better-informed decisions.</text>
+ <path d="M57 342H705" stroke="#242323" stroke-width="1"/>
+ <rect x="57" y="362" width="10" height="10" fill="#a82d30"/>
+ <text x="78" y="372" font-family="monospace" font-size="12" letter-spacing="1.6">AI-POWERED DECISION SUPPORT</text>
+ <text x="57" y="394" font-family="monospace" font-size="11" letter-spacing="1.4">IN DEVELOPMENT  /  CLOSED SOURCE</text>
+</g>
+</svg>
